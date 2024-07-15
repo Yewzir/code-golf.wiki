@@ -1,2 +1,0 @@
-- [Tips for golfing in sed](https://codegolf.stackexchange.com/questions/51323/tips-for-golfing-in-sed)
-- [sed manual](https://www.gnu.org/software/sed/manual/sed.html)
